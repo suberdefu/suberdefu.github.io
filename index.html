@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dil ve Konuşma Terapisti | Portfolyo</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* --- GENEL AYARLAR --- */
+        :root {
+            --ana-renk: #2C7A7B; /* Koyu Turkuaz/Yeşil - Güven verir */
+            --ikincil-renk: #E6FFFA; /* Çok açık pastel yeşil - Ferahlık */
+            --yazi-rengi: #2D3748; /* Koyu gri - Okunabilirlik */
+            --arka-plan: #ffffff;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Poppins', sans-serif;
+            color: var(--yazi-rengi);
+            background-color: var(--arka-plan);
+            line-height: 1.6;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; padding: 0; }
+
+        /* --- BAŞLIK (HEADER) --- */
+        header {
+            background-color: var(--ikincil-renk);
+            padding: 40px 20px;
+            text-align: center;
+            border-bottom: 5px solid var(--ana-renk);
+        }
+
+        .profil-foto {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid var(--ana-renk);
+            margin-bottom: 20px;
+            background-color: #ddd; /* Fotoğraf yoksa gri durur */
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin: 10px 0;
+            color: var(--ana-renk);
+        }
+
+        .unvan {
+            font-size: 1.2rem;
+            font-weight: 300;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: #555;
+        }
+
+        /* --- İÇERİK KUTULARI --- */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        section {
+            margin-bottom: 60px;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            color: var(--ana-renk);
+            border-bottom: 2px solid var(--ikincil-renk);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* --- HİZMETLER / ÇALIŞMA ALANLARI --- */
+        .hizmetler-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .hizmet-kutu {
+            background: #fff;
+            border: 1px solid #e2e8f0;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            transition: transform 0.2s;
+            text-align: center;
+        }
+
+        .hizmet-kutu:hover {
+            transform: translateY(-5px);
+            border-color: var(--ana-renk);
+        }
+
+        .hizmet-kutu i {
+            font-size: 2rem;
+            color: var(--ana-renk);
+            margin-bottom: 15px;
+        }
+
+        .hizmet-kutu h3 {
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+
+        /* --- İLETİŞİM --- */
+        .iletisim-bilgileri {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .iletisim-satir {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 1.1rem;
+        }
+
+        .iletisim-satir i {
+            width: 30px;
+            color: var(--ana-renk);
+            text-align: center;
+            font-size: 1.3rem;
+        }
+
+        .buton {
+            display: inline-block;
+            background-color: var(--ana-renk);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            margin-top: 10px;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+        .buton:hover {
+            background-color: #235c5d;
+        }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #f7fafc;
+            font-size: 0.9rem;
+            color: #718096;
+        }
+
+        /* MOBİL UYUMLULUK */
+        @media (max-width: 600px) {
+            h1 { font-size: 2rem; }
+            .container { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="https://via.placeholder.com/150" alt="Profil Fotoğrafı" class="profil-foto">
+        
+        <h1 id="isim">[İSİM SOYİSİM BURAYA]</h1>
+        <div class="unvan">Dil ve Konuşma Terapisti</div>
+    </header>
+
+    <div class="container">
+        
+        <section id="hakkimda">
+            <h2>Hakkımda</h2>
+            <p>
+                Merhaba, ben [İSİM]. Dil ve konuşma bozuklukları alanında çocuklara ve yetişkinlere yönelik değerlendirme ve terapi hizmetleri sunuyorum. 
+                Amacım, bireylerin iletişim becerilerini en üst seviyeye çıkararak yaşam kalitelerini artırmalarına destek olmaktır. 
+                Kanıta dayalı terapi yöntemleri ile her danışanıma özel, bireyselleştirilmiş bir yol haritası çiziyorum.
+            </p>
+            <p>
+                [Üniversite Adı] Dil ve Konuşma Terapisi bölümünden mezun oldum. Şu anda [Şehir/Kurum] bünyesinde danışan kabul etmekteyim.
+            </p>
+        </section>
+
+        <section id="calisma-alanlari">
+            <h2>Çalışma Alanları</h2>
+            <div class="hizmetler-grid">
+                <div class="hizmet-kutu">
+                    <i class="fa-solid fa-comments"></i>
+                    <h3>Gecikmiş Dil ve Konuşma</h3>
+                    <p>Çocukların dil gelişim süreçlerinin değerlendirilmesi ve desteklenmesi.</p>
+                </div>
+                <div class="hizmet-kutu">
+                    <i class="fa-solid fa-microphone-lines"></i>
+                    <h3>Konuşma Sesi Bozuklukları</h3>
+                    <p>Artikülasyon ve fonolojik bozuklukların terapisi (Harf/Ses hataları).</p>
+                </div>
+                <div class="hizmet-kutu">
+                    <i class="fa-solid fa-user-clock"></i>
+                    <h3>Akıcılık Bozuklukları</h3>
+                    <p>Kekemelik ve hızlı bozuk konuşma üzerine terapi yöntemleri.</p>
+                </div>
+                <div class="hizmet-kutu">
+                    <i class="fa-solid fa-brain"></i>
+                    <h3>Edinilmiş Dil Bozuklukları</h3>
+                    <p>Afazi ve inme sonrası dil ve konuşma terapisi.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="iletisim">
+            <h2>İletişim</h2>
+            <div class="iletisim-bilgileri">
+                <div class="iletisim-satir">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>[Açık Adres Bilgisi Buraya Gelecek - İlçe / Şehir]</span>
+                </div>
+                
+                <div class="iletisim-satir">
+                    <i class="fa-solid fa-phone"></i>
+                    <a href="tel:+905550000000">0 555 000 00 00 (Tıkla Ara)</a>
+                </div>
+
+                <div class="iletisim-satir">
+                    <i class="fa-solid fa-envelope"></i>
+                    <a href="mailto:ornek@mail.com">ornek@mail.com</a>
+                </div>
+
+                <div class="iletisim-satir">
+                    <i class="fa-brands fa-instagram"></i>
+                    <a href="https://instagram.com/kullaniciadi" target="_blank" class="buton">Instagram'da Takip Et</a>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Dil ve Konuşma Terapisti [İsim Soyisim]. Tüm Hakları Saklıdır.</p>
+    </footer>
+
+</body>
+</html>
